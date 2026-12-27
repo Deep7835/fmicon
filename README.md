@@ -215,6 +215,7 @@ document.querySelector("#icon").innerHTML = svg;
 
 - [Plain HTML](examples/plain-html/index.html)
 - [Vue 3 + Vite](examples/vue/README.md)
+- [Next.js](examples/nextjs/README.md)
 
 ## The 9 styles
 
