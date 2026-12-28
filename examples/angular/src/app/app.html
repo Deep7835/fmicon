@@ -1,0 +1,78 @@
+<main>
+  <h1>fmicon — Angular Example</h1>
+  <p>Using fmicon icons through a small Angular component.</p>
+
+  <section>
+    <h2>1. Basic icons</h2>
+    <div class="row">
+      <app-icon [icon]="home" label="Home" />
+      <app-icon [icon]="lock" label="Lock" />
+      <app-icon [icon]="searchNormal" label="Search" />
+    </div>
+  </section>
+
+  <section>
+    <h2>2. Variants</h2>
+    <div class="row">
+      @for (variant of variants; track variant) {
+        <div class="sample">
+          <app-icon [icon]="lock" [variant]="variant" [size]="32" />
+          <span>{{ variant }}</span>
+        </div>
+      }
+    </div>
+  </section>
+
+  <section>
+    <h2>3. Sizes</h2>
+    <div class="row">
+      @for (size of sizes; track size) {
+        <div class="sample">
+          <app-icon [icon]="home" [size]="size" />
+          <span>{{ size }}px</span>
+        </div>
+      }
+    </div>
+  </section>
+
+  <section>
+    <h2>4. Colours</h2>
+    <div class="row">
+      @for (colour of colours; track colour) {
+        <div class="sample">
+          <app-icon [icon]="home" [size]="32" [color]="colour" />
+          <span>{{ colour }}</span>
+        </div>
+      }
+    </div>
+  </section>
+
+  <section>
+    <h2>5. Stroke widths</h2>
+    <div class="row">
+      @for (width of widths; track width) {
+        <div class="sample">
+          <app-icon [icon]="home" variant="linear" [size]="32" [strokeWidth]="width" />
+          <span>{{ width }}</span>
+        </div>
+      }
+    </div>
+  </section>
+
+  <section>
+    <h2>6. In a button</h2>
+    <button
+      type="button"
+      class="favourite"
+      [attr.aria-pressed]="favourite()"
+      (click)="favourite.set(!favourite())"
+    >
+      <app-icon
+        [icon]="heart"
+        [variant]="favourite() ? 'bold' : 'linear'"
+        [color]="favourite() ? '#dc2626' : undefined"
+      />
+      Favourite
+    </button>
+  </section>
+</main>
