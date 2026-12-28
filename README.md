@@ -173,6 +173,12 @@ To recolour or resize icons from JavaScript without a build step, load the `fmic
       <td colspan="2">Copy ready code from any icon's page</td>
       <td><a href="https://fmicon.dev/docs/flutter">Guide</a></td>
     </tr>
+    <tr>
+      <td align="center"><img src="https://cdn.simpleicons.org/laravel/FF2D20" width="24" alt=""></td>
+      <td>PHP and Laravel</td>
+      <td colspan="2">Use the files from <code>fmicon-svg</code></td>
+      <td><a href="docs/php-laravel.md">Guide</a></td>
+    </tr>
   </tbody>
 </table>
 
