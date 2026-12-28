@@ -253,6 +253,7 @@ A small app with Vite is in [examples/vanilla](examples/vanilla).
 - [Vue 3 + Vite](examples/vue/README.md)
 - [Next.js](examples/nextjs/README.md)
 - [Astro](examples/astro/README.md)
+- [Angular](examples/angular/README.md)
 
 ## Bundle size
 
